@@ -1,0 +1,101 @@
+:root {
+    --bg-color: #f4f4f9;
+    --card-bg: #ffffff;
+    --primary: #4a90e2;
+    --text-main: #333333;
+    --error: #e74c3c;
+    --success: #2ecc71;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    margin: 0;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.search-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+input {
+    padding: 10px;
+    font-size: 1rem;
+    font-family: monospace;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: #357abd;
+}
+
+button:disabled {
+    background-color: #9abce3;
+    cursor: not-allowed;
+}
+
+.results-section {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.result-card {
+    background: var(--card-bg);
+    border-radius: 8px;
+    padding: 15px;
+    display: flex;
+    gap: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    align-items: center;
+}
+
+.result-info {
+    flex: 1;
+}
+
+.result-card img {
+    max-width: 250px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.error {
+    color: var(--error);
+    font-weight: bold;
+}
+
+.high-match { color: var(--success); font-weight: bold; }
+.low-match { color: var(--error); }

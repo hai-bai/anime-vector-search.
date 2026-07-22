@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trace.moe Vector Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Anime Scene Locator</h1>
+            <p>Proxying vector search requests to Trace.moe</p>
+        </header>
+
+        <section class="search-section">
+            <!-- Hardcoded for demonstration, but editable by the user -->
+            <label for="vectorInput">Image Vector (Base64/Hash representation):</label>
+            <input type="text" id="vectorInput" value="IBgHEw0NExYYDw4QDw8NEhARDg0TIgwaERMRGhMIDAsJ" />
+            <button id="searchBtn">Search Anime</button>
+        </section>
+
+        <!-- Dynamic area where JS will inject the API response -->
+        <section class="results-section" id="resultsContainer">
+            <!-- Results will appear here -->
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
